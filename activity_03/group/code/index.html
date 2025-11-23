@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Intern Dashboard - Ashesi University</title>
+    <!--Linking Google Font Link For Icons-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar">
+            <div class="logo">
+                 <!--<img src="ashesi_logo.png" alt="Ashesi University Logo">
+                 </div>-->
+            
+                <h2>Ashesi FI Portal</h2>
+            </div>
+            <ul class="nav-links">
+    <li>
+        <a href="#" class="nav-link active" data-section="dashboard">
+            <span class="material-symbols-outlined">dashboard</span>
+            Dashboard
+        </a>
+    </li>
+    <li>
+        <a href="#" class="nav-link" data-section="courses">
+            <span class="material-symbols-outlined">menu_book</span>
+            Course List
+        </a>
+    </li>
+    <li>
+        <a href="#" class="nav-link" data-section="sessions">
+            <span class="material-symbols-outlined">schedule</span>
+            Sessions
+        </a>
+    </li>
+    <li>
+        <a href="#" class="nav-link" data-section="reports">
+            <span class="material-symbols-outlined">description</span>
+            Reports
+        </a>
+    </li>
+    <li>
+    <a href="#" class="nav-link" data-section="auditors">
+        <span class="material-symbols-outlined">manage_search</span>
+        Audit Management
+    </a>
+</li>
+    <li>
+        <a href="#" class="nav-link" data-section="profile">
+            <span class="material-symbols-outlined">person</span>
+            Profile
+        </a>
+    </li>
+    <li>
+        <a href="#" class="nav-link" data-section="settings">
+            <span class="material-symbols-outlined">settings</span>
+            Settings
+        </a>
+    </li>
+</ul>
+            <div class="user-info">
+                <p><span id="userName"> Faculty Intern</span></p>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h1 id="sectionTitle">Faculty Intern Dashboard</h1>
+                <div class="user-welcome">
+                    <span id="welcomeMessage">Loading...</span>
+                </div>
+            </header>
+
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="content-section active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total Courses</h3>
+                        <p id="totalCourses">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Upcoming Sessions</h3>
+                        <p id="upcomingSessions">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Recent Reports</h3>
+                        <p id="recentReports">0</p>
+                    </div>
+                    
+                    
+                </div>
+                
+                <div class="quick-actions">
+                    <h3>Quick Actions</h3>
+                    <div class="action-buttons">
+                        <button class="action-btn" onclick="showSection('courses')">View Courses</button>
+                        <button class="action-btn" onclick="showSection('sessions')">Manage Sessions</button>
+                        <button class="action-btn" onclick="showSection('reports')">Generate Report</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Course List Section -->
+           <section id="courses" class="content-section">
+            <div class="section-header">
+                <h2>Course List</h2>
+            </div>
+            
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Introduction to Programming</h3>
+                    <p><strong>Course Code:</strong> CS101</p>
+                    <p><strong>Schedule:</strong> Mondays & Wednesdays, 8:00 AM - 9:30 AM</p>
+                </div>
+
+        <div class="card">
+            <h3>Data Structures</h3>
+            <p><strong>Course Code:</strong> CS202</p>
+            <p><strong>Schedule:</strong> Tuesdays & Thursdays, 10:00 AM - 11:30 AM</p>
+        </div>
+
+        <div class="card">
+            <h3>Database Systems</h3>
+            <p><strong>Course Code:</strong> CS305</p>
+            <p><strong>Schedule:</strong> Fridays, 1:00 PM - 3:30 PM</p>
+        </div>
+    </div>
+</section>
+            <!-- Sessions Section -->
+            <section id="sessions" class="content-section">
+                <div class="section-header">
+                    <h2>Teaching Sessions</h2>
+                    <button class="add-btn">+ Schedule Session</button>
+                </div>
+                <div class="cards-container" id="sessionsContainer">
+                    <!-- Sessions will be loaded here -->
+                </div>
+            </section>
+
+            <!-- Reports Section -->
+            <section id="reports" class="content-section">
+                <div class="section-header">
+                    <h2>Reports</h2>
+                    <button class="add-btn">+ Create Report</button>
+                </div>
+                <div class="cards-container" id="reportsContainer">
+                    <!-- Reports will be loaded here -->
+                </div>
+            </section>
+            
+
+            <!-- Profile Section -->
+<section id="profile" class="content-section">
+    <div class="section-header">
+        <h2>Profile</h2>
+        <p>View your faculty intern details here.</p>
+    </div>
+    <div class="profile-content">
+        <p><strong>Name:</strong> Dr. Kosah</p>
+        <p><strong>Role:</strong> Faculty Intern</p>
+        <p><strong>Email:</strong> dr.kosah@ashesi.edu.gh</p>
+    </div>
+</section>
+
+<!-- Settings Section -->
+<section id="settings" class="content-section">
+    <div class="section-header">
+        <h2>Settings</h2>
+        <p>Manage your preferences and account settings here.</p>
+    </div>
+    
+</section>
+
+<section id="auditors" class="content-section">
+    <div class="section-header">
+        <h2>Audit Management</h2>
+        <p>Review and manage course and session audits.</p>
+    </div>
+
+    <div class="audit-system">
+        <div class="audit-explanation">
+            <h3>About Auditing</h3>
+            <p>Auditing ensures that teaching and learning activities are properly conducted and documented.</p>
+            <ul>
+                <li>Review session reports submitted by instructors.</li>
+                <li>Approve or deny reports based on accuracy and completeness.</li>
+                <li>Provide feedback for improvement.</li>
+            </ul>
+        </div>
+
+        <div class="audit-list">
+            <div class="audit-item">
+                <span>CS101 - Introduction to Programming</span>
+                <div class="audit-actions">
+                    <button class="approve-btn">Approve</button>
+                    <button class="deny-btn">Deny</button>
+                </div>
+            </div>
+
+            <div class="audit-item">
+                <span>CS202 - Data Structures</span>
+                <div class="audit-actions">
+                    <button class="approve-btn">Approve</button>
+                    <button class="deny-btn">Deny</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

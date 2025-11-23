@@ -1,0 +1,17 @@
+<?php
+$servername = "localhost";
+$username = "root";  // your MySQL username
+$password = "";      // your MySQL password
+$dbname = "attendance_db";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+// Optional: set charset to avoid weird characters
+$conn->set_charset("utf8mb4");
+?>
